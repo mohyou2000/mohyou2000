@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Mohammed Majid, NOC and SOC analyst: Zabbix, Grafana, Ansible, Linux">
+  <title>Mohammed Majid - NOC / SOC analyst</title>
+
+  <!-- light terminal banner, shown when the reader's theme is light -->
+  <defs>
+    <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#0969da" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" fill="#f6f8fa"/>
+  <rect width="1200" height="320" fill="url(#grid-light)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" fill="none" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- terminal window -->
+  <rect x="40" y="36" width="1120" height="248" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="40" y="36" width="1120" height="40" rx="10" fill="#eaeef2"/>
+  <rect x="40" y="66" width="1120" height="10" fill="#eaeef2"/>
+  <circle cx="68" cy="56" r="6" fill="#cf222e"/>
+  <circle cx="90" cy="56" r="6" fill="#bf8700"/>
+  <circle cx="112" cy="56" r="6" fill="#1a7f37"/>
+  <text x="140" y="61" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" fill="#59636e">majid@noc: ~</text>
+  <line x1="40" y1="76" x2="1160" y2="76" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- prompt lines -->
+  <text x="70" y="118" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" fill="#1a7f37">$</text>
+  <text x="92" y="118" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" fill="#59636e">whoami</text>
+
+  <text x="70" y="152" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="26" font-weight="bold" fill="#1f2328">mohammed majid</text>
+  <text x="70" y="178" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#9a6700">noc / soc analyst</text>
+  <text x="248" y="178" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#59636e">&#183; tanger med, since 2025</text>
+
+  <text x="70" y="214" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" fill="#1a7f37">$</text>
+  <text x="92" y="214" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" fill="#59636e">ls stack/</text>
+  <text x="70" y="242" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#0969da">zabbix</text>
+  <text x="136" y="242" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#1f2328">grafana</text>
+  <text x="216" y="242" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#1f2328">ansible</text>
+  <text x="296" y="242" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#1f2328">linux</text>
+  <text x="352" y="242" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#1f2328">fluentd</text>
+  <text x="424" y="242" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#1f2328">opensearch</text>
+  <text x="520" y="242" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#1f2328">docker</text>
+  <text x="584" y="242" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#1f2328">python</text>
+  <text x="648" y="242" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#1f2328">bash</text>
+
+  <!-- status column -->
+  <line x1="760" y1="96" x2="760" y2="264" stroke="#d0d7de" stroke-width="1"/>
+
+  <text x="790" y="118" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" fill="#59636e" letter-spacing="1.5">STATUS</text>
+
+  <circle cx="796" cy="146" r="5" fill="#bf8700"/>
+  <text x="812" y="151" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" fill="#1f2328">zabbix certified specialist</text>
+  <text x="1130" y="151" text-anchor="end" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" fill="#9a6700">in progress</text>
+
+  <circle cx="796" cy="176" r="5" fill="#1a7f37"/>
+  <text x="812" y="181" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" fill="#1f2328">open to</text>
+  <text x="1130" y="181" text-anchor="end" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" fill="#1a7f37">noc &#183; sysadmin</text>
+
+  <circle cx="796" cy="206" r="5" fill="#0969da"/>
+  <text x="812" y="211" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" fill="#1f2328">based in</text>
+  <text x="1130" y="211" text-anchor="end" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" fill="#0969da">rabat / tangier</text>
+
+  <text x="790" y="246" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" fill="#59636e">ensa f&#232;s &#183; 2024</text>
+</svg>
