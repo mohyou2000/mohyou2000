@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Mohammed Majid, NOC and SOC analyst: Zabbix, Grafana, Ansible, Linux">
-  <title>Mohammed Majid - NOC / SOC analyst</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Mohammed Majid, NOC analyst: Zabbix, Grafana, Ansible, Linux">
+  <title>Mohammed Majid - NOC analyst</title>
 
   <!-- dark terminal banner, shown when the reader's theme is dark -->
   <defs>
@@ -32,8 +32,7 @@
   <text x="92" y="118" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" fill="#8b949e">whoami</text>
 
   <text x="70" y="152" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="26" font-weight="bold" fill="#e6edf3">mohammed majid</text>
-  <text x="70" y="178" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#d29922">noc / soc analyst</text>
-  <text x="248" y="178" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#8b949e">&#183; tanger med</text>
+  <text x="70" y="178" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#d29922">noc analyst</text>
 
   <text x="70" y="214" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" fill="#3fb950">$</text>
   <text x="92" y="214" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" fill="#8b949e">ls stack/</text>

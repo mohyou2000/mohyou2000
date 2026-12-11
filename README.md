@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-light.svg" alt="Mohammed Majid, NOC and SOC analyst: Zabbix, Grafana, Ansible, Linux" width="100%">
+  <img src="assets/banner-light.svg" alt="Mohammed Majid, NOC analyst: Zabbix, Grafana, Ansible, Linux" width="100%">
 </picture>
 
 <p align="center">
@@ -23,7 +23,7 @@
 
 ### `$ cat about.md`
 
-NOC / SOC analyst at **Tanger Med**: monitoring, alerting, log pipelines, Linux hosts, and the automation around them. ENSA Fès graduate. Zabbix Certified Specialist in progress.
+NOC analyst: monitoring, alerting, log pipelines, Linux hosts, and the automation around them. ENSA Fès graduate. Zabbix Certified Specialist in progress.
 
 The repos below are lab and learning projects on a personal test environment. They are not employer work.
 
