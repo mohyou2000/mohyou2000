@@ -23,7 +23,7 @@
 
 ### `$ cat about.md`
 
-NOC analyst: monitoring, alerting, log pipelines, Linux hosts, and the automation around them. ENSA Fès graduate. Zabbix Certified Specialist in progress.
+NOC analyst: monitoring, alerting, log pipelines, Linux hosts, and the automation around them. Zabbix Certified Specialist in progress.
 
 The repos below are lab and learning projects on a personal test environment. They are not employer work.
 
