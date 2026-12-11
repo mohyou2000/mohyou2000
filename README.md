@@ -23,7 +23,7 @@
 
 ### `$ cat about.md`
 
-NOC / SOC analyst at **Tanger Med** since January 2025: monitoring, alerting, log pipelines, Linux hosts, and the automation around them. ENSA Fès, 2024. Zabbix Certified Specialist in progress.
+NOC / SOC analyst at **Tanger Med**: monitoring, alerting, log pipelines, Linux hosts, and the automation around them. ENSA Fès graduate. Zabbix Certified Specialist in progress.
 
 The repos below are lab and learning projects on a personal test environment. They are not employer work.
 
@@ -40,7 +40,7 @@ The repos below are lab and learning projects on a personal test environment. Th
 - Building the one-command Zabbix demo: server, agent and Grafana up together, dashboard already provisioned, real data flowing.
 - Adding something useful to one of the labs most days, with the checks that go with it.
 - Zabbix Certified Specialist: in progress.
-- Open to NOC analyst and sysadmin roles in Rabat and Tangier.
+- Open to NOC analyst and sysadmin roles.
 
 ### `$ open demo/`
 
@@ -62,4 +62,4 @@ Zabbix on http://localhost:8080, Grafana on http://localhost:3000 with the dashb
 
 ### `$ tail -f contact`
 
-Open to NOC analyst and sysadmin roles in Rabat and Tangier.
+Open to NOC analyst and sysadmin roles.

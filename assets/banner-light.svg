@@ -28,7 +28,7 @@
 
   <text x="70" y="152" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="26" font-weight="bold" fill="#1f2328">mohammed majid</text>
   <text x="70" y="178" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#9a6700">noc / soc analyst</text>
-  <text x="248" y="178" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#59636e">&#183; tanger med, since 2025</text>
+  <text x="248" y="178" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" fill="#59636e">&#183; tanger med</text>
 
   <text x="70" y="214" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" fill="#1a7f37">$</text>
   <text x="92" y="214" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" fill="#59636e">ls stack/</text>
@@ -47,17 +47,13 @@
 
   <text x="790" y="118" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" fill="#59636e" letter-spacing="1.5">STATUS</text>
 
-  <circle cx="796" cy="146" r="5" fill="#bf8700"/>
-  <text x="812" y="151" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" fill="#1f2328">zabbix certified specialist</text>
-  <text x="1130" y="151" text-anchor="end" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" fill="#9a6700">in progress</text>
+  <circle cx="796" cy="158" r="5" fill="#bf8700"/>
+  <text x="812" y="163" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" fill="#1f2328">zabbix certified specialist</text>
+  <text x="1130" y="163" text-anchor="end" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" fill="#9a6700">in progress</text>
 
-  <circle cx="796" cy="176" r="5" fill="#1a7f37"/>
-  <text x="812" y="181" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" fill="#1f2328">open to</text>
-  <text x="1130" y="181" text-anchor="end" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" fill="#1a7f37">noc &#183; sysadmin</text>
+  <circle cx="796" cy="194" r="5" fill="#1a7f37"/>
+  <text x="812" y="199" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" fill="#1f2328">open to</text>
+  <text x="1130" y="199" text-anchor="end" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" fill="#1a7f37">noc &#183; sysadmin</text>
 
-  <circle cx="796" cy="206" r="5" fill="#0969da"/>
-  <text x="812" y="211" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" fill="#1f2328">based in</text>
-  <text x="1130" y="211" text-anchor="end" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" fill="#0969da">rabat / tangier</text>
 
-  <text x="790" y="246" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" fill="#59636e">ensa f&#232;s &#183; 2024</text>
 </svg>
