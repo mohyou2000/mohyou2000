@@ -37,7 +37,7 @@ The repos below are lab and learning projects on a personal test environment. Th
 
 ### `$ cat now.md`
 
-- Building the one-command Zabbix demo: server, agent and Grafana up together, dashboard already provisioned, real data flowing.
+- The one-command Zabbix demo: server, agent and Grafana up together, dashboard already provisioned, and a problem open on purpose so there is something to look at.
 - Adding something useful to one of the labs most days, with the checks that go with it.
 - Zabbix Certified Specialist: in progress.
 - Open to NOC analyst and sysadmin roles.
