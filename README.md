@@ -29,11 +29,11 @@ The repos below are lab and learning projects on a personal test environment. Th
 
 ### `$ ls labs/`
 
-- **[zabbix-monitoring-lab](https://github.com/mohyou2000/zabbix-monitoring-lab)** — Zabbix 7.0 in Docker Compose: a server and HA pair, custom templates for HAProxy, Fluentd, OpenSearch and NOC checks, a Python API toolkit, userparameter collectors, a trapper sender and one command that brings the whole stack up with a provisioned Grafana dashboard.
+- **[zabbix-monitoring-lab](https://github.com/mohyou2000/zabbix-monitoring-lab)** — Zabbix 7.0 in Docker Compose, with an 8.0 exam-practice variant beside it: custom templates for HAProxy, Fluentd, OpenSearch and NOC checks, a Python API toolkit, userparameter collectors, a trapper sender, and one command that brings the whole stack up with a provisioned Grafana dashboard.
 - **[grafana-prometheus-lab](https://github.com/mohyou2000/grafana-prometheus-lab)** — Grafana and Prometheus with the datasource and dashboards provisioned from files, host alert rules, and an audit tool that reports the rules likely to be noisy or silent.
 - **[ansible-zabbix-agent](https://github.com/mohyou2000/ansible-zabbix-agent)** — Ansible role that deploys Zabbix Agent 2, renders plugin configuration and registers the host through the API, exercised against a mock API.
 - **[log-pipeline-lab](https://github.com/mohyou2000/log-pipeline-lab)** — Fluentd to OpenSearch pipeline with the dashboards defined as saved objects and a validator that checks them against the pipeline config.
-- **[windows-server-virtualization-lab](https://github.com/mohyou2000/windows-server-virtualization-lab)** — Hyper-V, VMware PowerCLI and Windows Server / Active Directory scripts.
+- **[windows-server-virtualization-lab](https://github.com/mohyou2000/windows-server-virtualization-lab)** — Hyper-V, VMware PowerCLI and Windows Server / Active Directory scripts, with Python reviews that read the saved exports and flag what needs attention.
 
 ### `$ cat now.md`
 
